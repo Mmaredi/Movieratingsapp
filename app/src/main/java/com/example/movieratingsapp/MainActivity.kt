@@ -291,7 +291,7 @@ class MainActivity : ComponentActivity() {
                                     onClick = { currentScreen.value = "main" },
                                     modifier = Modifier.fillMaxWidth()
                                 ) {
-                                    Text("Return to Main Screens")
+                                    Text("Return to Main Screen")
                                 }
                             }
                         }
